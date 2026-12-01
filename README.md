@@ -56,3 +56,8 @@ Developed by AI Companion Lab. Copyright (c) 2026 Mijeon Cho.
 
 - Typing Practice bundles eight original texts (a short new story and an "add your own story" guide in each of Korean, English, Chinese and Japanese). You can add personal story files as JSON; see the manual. The 20 earlier retellings are not included (see [Content list](CONTENT-LIST.md)).
 - Windows 11 x64 only (tested). The executable is not code-signed.
+
+
+## Contributors
+
+- [pwrarj](https://github.com/pwrarj) (youjong jung)
